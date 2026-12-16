@@ -1,9 +1,12 @@
-V|2026.12.16.0223|16.12.2026
+V|2026.12.16.1038|16.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
 G|sol|off|Солянка|Solyanka|39 модов|39 mods|авторы её больше не поддерживают|no longer supported by its authors|
 G|kot|off|Котянка|Kotyanka|45 модов|45 mods|авторы её больше не поддерживают|no longer supported by its authors|
 G|zel|off|Зелмоды|Zel mods|5 модов|5 mods|ZelDomiks не работает вместе с Протекторатом|ZelDomiks does not work with the Protectorate|
+G|den|off|Моды Дена|Den mods|31 мод|31 mods|авторы их больше не поддерживают|no longer supported by their authors|
+G|arti|off|Моды Арти|Arti mods|3 мода|3 mods|авторы их больше не поддерживают|no longer supported by their authors|
+G|other|off|Другие|Others|42 мода (расширенная галактика, курсоры, графика ТИ и другое)|42 mods (extended galaxy, cursors, Shadow of the Empire graphics and more)|||
 S|Evolution\EvoAmmoBox
 S|Evolution\EvoArmada
 S|Evolution\EvoArtDominator
