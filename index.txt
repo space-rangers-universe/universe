@@ -1,0 +1,525 @@
+V|2026.12.16.0223|16.12.2026
+G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
+G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
+G|sol|off|Солянка|Solyanka|39 модов|39 mods|авторы её больше не поддерживают|no longer supported by its authors|
+G|kot|off|Котянка|Kotyanka|45 модов|45 mods|авторы её больше не поддерживают|no longer supported by its authors|
+G|zel|off|Зелмоды|Zel mods|5 модов|5 mods|ZelDomiks не работает вместе с Протекторатом|ZelDomiks does not work with the Protectorate|
+S|Evolution\EvoAmmoBox
+S|Evolution\EvoArmada
+S|Evolution\EvoArtDominator
+S|Evolution\EvoBalance
+S|Evolution\EvoComfyCamo
+S|Evolution\EvoDeepSearch
+S|Evolution\EvoFairTrade
+S|Evolution\EvoFemRangers
+S|Evolution\EvoFreeInflation
+S|Evolution\EvoGkvan
+S|Evolution\EvoJamming
+S|Evolution\EvoMabokit
+S|Evolution\EvoMC
+S|Evolution\EvoMM
+S|Evolution\EvoMMUnique
+S|Evolution\EvoMusic
+S|Evolution\EvoNewBeginnings
+S|Evolution\EvoNoInflation
+S|Evolution\EvoOldBeacon
+S|Evolution\EvoRepairBox
+S|Evolution\EvoSB
+S|Evolution\EvoTranc
+S|Evolution\EvoTrancNPC
+S|Expansion\ExpAcryn
+S|Expansion\ExpArts
+S|Expansion\ExpArtsPlus
+S|Expansion\ExpAutoSearch
+S|Expansion\ExpBasesAutoUpgrade
+S|Expansion\ExpBK
+S|Expansion\ExpBlackMarket
+S|Expansion\ExpCaravan
+S|Expansion\ExpCB
+S|Expansion\ExpExplorers
+S|Expansion\ExpGuns
+S|Expansion\ExpHulls
+S|Expansion\ExpHullsBases
+S|Expansion\ExpImplants
+S|Expansion\ExpInfoCenter
+S|Expansion\ExpPanel
+S|Expansion\ExpPanelPlus
+S|Expansion\ExpPhysGun
+S|Expansion\ExpPilotBridge
+S|Expansion\ExpPlanets
+S|Expansion\ExpProgramsNPC
+S|Expansion\ExpRC
+S|Expansion\ExpRepair
+S|Expansion\ExpScienceRanks
+S|Expansion\ExpSkills
+S|Expansion\ExpSSB
+S|Expansion\ExpTC
+S|Expansion\ExpTraitors
+S|OtherMods\Assistant
+S|OtherMods\SR1ABMaps
+S|OtherMods\SR1BG
+S|OtherMods\SR1DoubleStar
+S|OtherMods\SR1Epidemy
+S|OtherMods\SR1Equipment
+S|OtherMods\SR1Faces
+S|OtherMods\SR1Gaals&Pirates
+S|OtherMods\SR1GovernmentQuests
+S|OtherMods\SR1Malocs&Traders
+S|OtherMods\SR1PelengZond
+S|OtherMods\SR1RedSkull
+S|OtherMods\SR1TextQuests
+S|PlanetaryBattles\PBEngine
+S|PlanetaryBattles\PBFirstPerson
+S|PlanetaryBattles\PBHelpFromAbove
+S|PlanetaryBattles\PBHomingMissiles
+S|PlanetaryBattles\PBMyDesigns
+S|PlanetaryBattles\PBNewColorBlack
+S|PlanetaryBattles\PBNewColorBlue
+S|PlanetaryBattles\PBNewColorCyan
+S|PlanetaryBattles\PBNewColorDomBlue
+S|PlanetaryBattles\PBNewColorDomGreen
+S|PlanetaryBattles\PBNewColorDomRed
+S|PlanetaryBattles\PBNewColorMix
+S|PlanetaryBattles\PBNewColorPink
+S|PlanetaryBattles\PBNewColorSov
+S|PlanetaryBattles\PBNewColorViolet
+S|PlanetaryBattles\PBNewColorWhite
+S|PlanetaryBattles\PBNewMaps
+S|PlanetaryBattles\PBNewSky
+S|PlanetaryBattles\PBRobotsAutoBoom
+S|PlanetaryBattles\PBSmartTurrets
+S|PlanetaryBattles\PBSR2Balance
+S|PlanetaryBattles\PBUniqueTemplates
+S|Revolution\RevABMaps
+S|Revolution\RevAcryn
+S|Revolution\RevCaravan
+S|Revolution\RevColonization
+S|Revolution\RevDiplomat
+S|Revolution\RevDominatorSpy
+S|Revolution\RevElection
+S|Revolution\RevJediQuest
+S|Revolution\RevRangersArts
+S|Revolution\RevScientist
+S|Revolution\RevTerrorist
+S|Revolution\RevTextQuests
+S|Revolution\RevWarriorsAttack
+S|Revolution\RevWarriorsVsPirates
+S|ShusRangers\ShuAsteroids
+S|ShusRangers\ShuBK
+S|ShusRangers\ShuBounty
+S|ShusRangers\ShuDomiks
+S|ShusRangers\ShuDomiksBoss
+S|ShusRangers\ShuDomiksPlus
+S|ShusRangers\ShuDomiksShipyards
+S|ShusRangers\ShuDomiksWin
+S|ShusRangers\ShuEmitter
+S|ShusRangers\ShuHomeland
+S|ShusRangers\ShuHulls
+S|ShusRangers\ShuKlissan
+S|ShusRangers\ShuMercs
+S|ShusRangers\ShuMercsHQ
+S|ShusRangers\ShuMM
+S|ShusRangers\ShuMusic
+S|ShusRangers\ShuNukes
+S|ShusRangers\ShuPirates
+S|ShusRangers\ShuPrison
+S|ShusRangers\ShuQuest
+S|ShusRangers\ShuQuestReward
+S|ShusRangers\ShuRangersAcryns
+S|ShusRangers\ShuRebellion
+S|ShusRangers\ShuRG
+S|ShusRangers\ShuSas
+S|ShusRangers\ShuSmugglers
+S|ShusRangers\ShuText
+S|ShusRangers\ShuWarriors
+S|Tweaks\AutoBot
+S|Tweaks\BlockDShipQ
+S|Tweaks\BlockDSystemQ
+S|Tweaks\BlockKillShipQ
+S|Tweaks\BlockMailQ
+S|Tweaks\BlockPirates
+S|Tweaks\BlockSOTE
+S|Tweaks\BlockTextQ
+S|Tweaks\CheatsOff
+S|Tweaks\CheatsTitleOff
+S|Tweaks\DevKit
+S|Tweaks\EndlessGame
+S|Tweaks\ExtraArtSlots
+S|Tweaks\GalamapBGChange
+S|Tweaks\KlaxonsCoalitionBG
+S|Tweaks\KlaxonsStationsBG
+S|Tweaks\KlaxonsUninhabitedBG
+S|Tweaks\ModsManual
+S|Tweaks\MusicControl
+S|Tweaks\NotSoMiniIcons
+S|Tweaks\NotSoMinimapX1.5
+S|Tweaks\NotSoMinimapX2.0
+S|Tweaks\NotSoMinimapX2.5
+S|Tweaks\OuterMusic
+S|Tweaks\SR2ArcadeBG
+S|Tweaks\SR2Dominators
+S|Tweaks\SR2DominatorsBalance
+S|Tweaks\SR2DominatorsMenu
+S|Tweaks\SR2GameOverBG
+S|Tweaks\SR2IntroBG
+S|Tweaks\SR2IntroMovie
+S|Tweaks\SR2LoadingScreen
+S|Tweaks\SR2MusicList
+S|Tweaks\SR2PQuestStyle
+S|Tweaks\SR2Reboot
+S|Tweaks\SR2RebootBalance
+S|Tweaks\SR2RebootMenu
+S|Tweaks\SR2RebootQuestsOff
+S|Tweaks\UtilityFunctionsPack
+S|AnotherMods\AMod_CammonPanel
+N|Солянка|Solyanka|AnotherMods\AMod_CammonPanel
+S|AnotherMods\AMod_DefStation
+N|Солянка|Solyanka|AnotherMods\AMod_DefStation
+S|AnotherMods\AMod_Invaders
+N|Солянка|Solyanka|AnotherMods\AMod_Invaders
+S|AnotherMods\AMod_Investitions
+N|Солянка|Solyanka|AnotherMods\AMod_Investitions
+S|AnotherMods\AMod_MapMarker
+N|Солянка|Solyanka|AnotherMods\AMod_MapMarker
+S|AnotherMods\AMod_Merchant
+N|Солянка|Solyanka|AnotherMods\AMod_Merchant
+S|AnotherMods\AMod_NpcEquipment
+N|Солянка|Solyanka|AnotherMods\AMod_NpcEquipment
+S|AnotherMods\AMod_Spacejunk
+N|Солянка|Solyanka|AnotherMods\AMod_Spacejunk
+S|OtherMods\AShipBonusInfo
+N|Солянка|Solyanka|OtherMods\AShipBonusInfo
+S|Solyanka\ATLPlanetInfo
+N|Солянка|Solyanka|Solyanka\ATLPlanetInfo
+S|Solyanka\GTLArtDominatorGiveaway
+N|Солянка|Solyanka|Solyanka\GTLArtDominatorGiveaway
+S|Solyanka\GTLBHGadgets
+N|Солянка|Solyanka|Solyanka\GTLBHGadgets
+S|Solyanka\GTLDefGenLimit
+N|Солянка|Solyanka|Solyanka\GTLDefGenLimit
+S|Solyanka\GTLFacilitate
+N|Солянка|Solyanka|Solyanka\GTLFacilitate
+S|Solyanka\GTLRewards
+N|Солянка|Solyanka|Solyanka\GTLRewards
+S|Solyanka\LEOAddonGunsMod
+N|Солянка|Solyanka|Solyanka\LEOAddonGunsMod
+S|Solyanka\LEOBlackMarketPlus
+N|Солянка|Solyanka|Solyanka\LEOBlackMarketPlus
+S|Solyanka\LEOContentMod
+N|Солянка|Solyanka|Solyanka\LEOContentMod
+S|Solyanka\LEODefendOrder
+N|Солянка|Solyanka|Solyanka\LEODefendOrder
+S|Solyanka\LEODestroyerUpdate
+N|Солянка|Solyanka|Solyanka\LEODestroyerUpdate
+S|Solyanka\LEODomPrierMod
+N|Солянка|Solyanka|Solyanka\LEODomPrierMod
+S|Solyanka\LEODrednougtUpdate
+N|Солянка|Solyanka|Solyanka\LEODrednougtUpdate
+S|Solyanka\LEOExzoShocker
+N|Солянка|Solyanka|Solyanka\LEOExzoShocker
+S|Solyanka\LEOGraphicsMod
+N|Солянка|Solyanka|Solyanka\LEOGraphicsMod
+S|Solyanka\LeoGraphicsUpdate
+N|Солянка|Solyanka|Solyanka\LeoGraphicsUpdate
+S|Solyanka\LEOHulls
+N|Солянка|Solyanka|Solyanka\LEOHulls
+S|Solyanka\LEOInfoBounty
+N|Солянка|Solyanka|Solyanka\LEOInfoBounty
+S|Solyanka\LEOKlissanEquip
+N|Солянка|Solyanka|Solyanka\LEOKlissanEquip
+S|Solyanka\LEOKlissanGuns
+N|Солянка|Solyanka|Solyanka\LEOKlissanGuns
+S|Solyanka\LEOKlissanShips
+N|Солянка|Solyanka|Solyanka\LEOKlissanShips
+S|Solyanka\LEOLastHulls
+N|Солянка|Solyanka|Solyanka\LEOLastHulls
+S|Solyanka\LEOMMMod
+N|Солянка|Solyanka|Solyanka\LEOMMMod
+S|Solyanka\LEOPBRebalance
+N|Солянка|Solyanka|Solyanka\LEOPBRebalance
+S|Solyanka\LEOQuestInfoMoney
+N|Солянка|Solyanka|Solyanka\LEOQuestInfoMoney
+S|Solyanka\LEOSupDomUpdate
+N|Солянка|Solyanka|Solyanka\LEOSupDomUpdate
+S|Solyanka\LEOUnion
+N|Солянка|Solyanka|Solyanka\LEOUnion
+S|Solyanka\LEOUnknownShips
+N|Солянка|Solyanka|Solyanka\LEOUnknownShips
+S|Solyanka\ShuQuad
+N|Солянка|Solyanka|Solyanka\ShuQuad
+S|Solyanka\SuperCoordinatorReturn
+N|Солянка|Solyanka|Solyanka\SuperCoordinatorReturn
+S|OtherMods\ZelDomiks
+S|OtherMods\ZelKligs
+S|OtherMods\ZelPirates
+S|OtherMods\ZelRangers
+S|PlanetaryBattles\ZelTemplates
+S|Den\DenBG
+N|моды Дена|Den mods|Den\DenBG
+S|Den\DenButtonsPack
+N|моды Дена|Den mods|Den\DenButtonsPack
+S|Den\DenDynamicBG
+N|моды Дена|Den mods|Den\DenDynamicBG
+S|Den\DenGalaxyMapKlingColors
+N|моды Дена|Den mods|Den\DenGalaxyMapKlingColors
+S|Den\DenNightBG
+N|моды Дена|Den mods|Den\DenNightBG
+S|Den\DenSettingsControl
+N|моды Дена|Den mods|Den\DenSettingsControl
+S|Den\Den_DatVersion\DenDatVersion_2.1.2424
+N|моды Дена|Den mods|Den\Den_DatVersion\DenDatVersion_2.1.2424
+S|Den\Den_DatVersion\DenDatVersion_2.1.2436
+N|моды Дена|Den mods|Den\Den_DatVersion\DenDatVersion_2.1.2436
+S|Den\Den_DatVersion\DenDatVersion_2.1.2442
+N|моды Дена|Den mods|Den\Den_DatVersion\DenDatVersion_2.1.2442
+S|Den\Den_UIRecolor\DenUIRecolorBlue
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorBlue
+S|Den\Den_UIRecolor\DenUIRecolorCyan
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorCyan
+S|Den\Den_UIRecolor\DenUIRecolorDarkGreen
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorDarkGreen
+S|Den\Den_UIRecolor\DenUIRecolorDarkGrey
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorDarkGrey
+S|Den\Den_UIRecolor\DenUIRecolorFei
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorFei
+S|Den\Den_UIRecolor\DenUIRecolorGreen
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorGreen
+S|Den\Den_UIRecolor\DenUIRecolorGrey
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorGrey
+S|Den\Den_UIRecolor\DenUIRecolorKling
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorKling
+S|Den\Den_UIRecolor\DenUIRecolorMagenta
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorMagenta
+S|Den\Den_UIRecolor\DenUIRecolorNeon
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorNeon
+S|Den\Den_UIRecolor\DenUIRecolorNeon2
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorNeon2
+S|Den\Den_UIRecolor\DenUIRecolorNeon3
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorNeon3
+S|Den\Den_UIRecolor\DenUIRecolorOrange
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorOrange
+S|Den\Den_UIRecolor\DenUIRecolorPeleng
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorPeleng
+S|Den\Den_UIRecolor\DenUIRecolorPink
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorPink
+S|Den\Den_UIRecolor\DenUIRecolorRed
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorRed
+S|Den\Den_UIRecolor\DenUIRecolorSuperWhite
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorSuperWhite
+S|Den\Den_UIRecolor\DenUIRecolorYellow
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolorYellow
+S|Den\Den_UIRecolor\DenUIRecolor_ExpInfoCenter
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolor_ExpInfoCenter
+S|Den\Den_UIRecolor\DenUIRecolor_ExtraArtSlots
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolor_ExtraArtSlots
+S|Den\Den_UIRecolor\DenUIRecolor_Mod_Interface
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolor_Mod_Interface
+S|Den\Den_UIRecolor\DenUIRecolor_ShuKlissan
+N|моды Дена|Den mods|Den\Den_UIRecolor\DenUIRecolor_ShuKlissan
+S|OtherMods\ArtiDesignDepartment
+N|моды Арти|Arti mods|OtherMods\ArtiDesignDepartment
+S|OtherMods\ArtiUniqueShipsPack
+N|моды Арти|Arti mods|OtherMods\ArtiUniqueShipsPack
+S|OtherMods\ArtiUniqueShipsPackPlus
+N|моды Арти|Arti mods|OtherMods\ArtiUniqueShipsPackPlus
+S|Kotyanka\Cat_Acryn
+N|Котянка|Kotyanka|Kotyanka\Cat_Acryn
+S|Kotyanka\Cat_AFSR
+N|Котянка|Kotyanka|Kotyanka\Cat_AFSR
+S|Kotyanka\Cat_Arts
+N|Котянка|Kotyanka|Kotyanka\Cat_Arts
+S|Kotyanka\Cat_Balance
+N|Котянка|Kotyanka|Kotyanka\Cat_Balance
+S|Kotyanka\Cat_Dev
+N|Котянка|Kotyanka|Kotyanka\Cat_Dev
+S|Kotyanka\Cat_DFSR
+N|Котянка|Kotyanka|Kotyanka\Cat_DFSR
+S|Kotyanka\Cat_Dragon
+N|Котянка|Kotyanka|Kotyanka\Cat_Dragon
+S|Kotyanka\Cat_FFSR
+N|Котянка|Kotyanka|Kotyanka\Cat_FFSR
+S|Kotyanka\Cat_Guns
+N|Котянка|Kotyanka|Kotyanka\Cat_Guns
+S|Kotyanka\Cat_Hulls
+N|Котянка|Kotyanka|Kotyanka\Cat_Hulls
+S|Kotyanka\Cat_MEFSR
+N|Котянка|Kotyanka|Kotyanka\Cat_MEFSR
+S|Kotyanka\Cat_MLPFSR
+N|Котянка|Kotyanka|Kotyanka\Cat_MLPFSR
+S|Kotyanka\Cat_MM
+N|Котянка|Kotyanka|Kotyanka\Cat_MM
+S|Kotyanka\Cat_Nuke
+N|Котянка|Kotyanka|Kotyanka\Cat_Nuke
+S|Kotyanka\Cat_PirateClan
+N|Котянка|Kotyanka|Kotyanka\Cat_PirateClan
+S|Kotyanka\Cat_Pizza
+N|Котянка|Kotyanka|Kotyanka\Cat_Pizza
+S|Kotyanka\Cat_Return
+N|Котянка|Kotyanka|Kotyanka\Cat_Return
+S|Kotyanka\Cat_Ships
+N|Котянка|Kotyanka|Kotyanka\Cat_Ships
+S|Kotyanka\Cat_SpiderMan
+N|Котянка|Kotyanka|Kotyanka\Cat_SpiderMan
+S|Kotyanka\Cat_SR1Equipment
+N|Котянка|Kotyanka|Kotyanka\Cat_SR1Equipment
+S|Kotyanka\Cat_Upgrade
+N|Котянка|Kotyanka|Kotyanka\Cat_Upgrade
+S|Kotyanka\Cat_Yamato
+N|Котянка|Kotyanka|Kotyanka\Cat_Yamato
+S|Kotyanka\Cat_Yamato_EvoBalance
+N|Котянка|Kotyanka|Kotyanka\Cat_Yamato_EvoBalance
+S|KotyankaPlus\Cat_Anigill
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Anigill
+S|KotyankaPlus\Cat_Ares
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Ares
+S|KotyankaPlus\Cat_Asteroid
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Asteroid
+S|KotyankaPlus\Cat_Blazer
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Blazer
+S|KotyankaPlus\Cat_Byhanka
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Byhanka
+S|KotyankaPlus\Cat_Daminikov
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Daminikov
+S|KotyankaPlus\Cat_Enterprise
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Enterprise
+S|KotyankaPlus\Cat_Excalibur
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Excalibur
+S|KotyankaPlus\Cat_Gollandec
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Gollandec
+S|KotyankaPlus\Cat_HullSeries
+N|Котянка|Kotyanka|KotyankaPlus\Cat_HullSeries
+S|KotyankaPlus\Cat_Keller
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Keller
+S|KotyankaPlus\Cat_Lucrehulk
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Lucrehulk
+S|KotyankaPlus\Cat_Mandalorec
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Mandalorec
+S|KotyankaPlus\Cat_MegaAcrynator
+N|Котянка|Kotyanka|KotyankaPlus\Cat_MegaAcrynator
+S|KotyankaPlus\Cat_Ministrator
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Ministrator
+S|KotyankaPlus\Cat_SimpleAcrynator
+N|Котянка|Kotyanka|KotyankaPlus\Cat_SimpleAcrynator
+S|KotyankaPlus\Cat_Slave
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Slave
+S|KotyankaPlus\Cat_Spectre
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Spectre
+S|KotyankaPlus\Cat_StarShip
+N|Котянка|Kotyanka|KotyankaPlus\Cat_StarShip
+S|KotyankaPlus\Cat_StarWanderer
+N|Котянка|Kotyanka|KotyankaPlus\Cat_StarWanderer
+S|KotyankaPlus\Cat_Terron
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Terron
+S|KotyankaPlus\Cat_Zil
+N|Котянка|Kotyanka|KotyankaPlus\Cat_Zil
+S|FHD_MODS\FHD_Animation
+S|FHD_MODS\FHD_Autopilot
+S|FHD_MODS\FHD_SpaceBG
+S|Andromeda\AModGalaxyLite
+S|Huk'sShit\Mod_Interface
+S|Huk'sShit\Mod_InterfaceBig
+S|Huk'sShit\Mod_InterfaceBigNormalText
+S|Morphyanka\MorphyPortraitPack
+S|OtherMods\CoffinDance
+S|OtherMods\ColorName
+S|OtherMods\DrKlesMod
+S|OtherMods\FlexTheUniverse
+S|OtherMods\ForsageBay
+S|OtherMods\Glovebox
+S|OtherMods\Man_BillionairesEvening
+S|OtherMods\Man_Gargantua
+S|OtherMods\ShootingStar
+S|OtherMods\SkyBG
+S|OtherMods\TretonFocus
+S|OtherMods\Union
+S|PlanetaryBattles\PBBombUnlimited
+S|PlanetaryBattles\PBGachiVoiceNoWeapon
+S|PlanetaryBattles\PBWC3SoundsAlliance
+S|PlanetaryBattles\PBWC3SoundsHorde
+S|PlanetaryBattles\PBWC3SoundsNightElves
+S|PlanetaryBattles\PBWC3SoundsUndead
+S|Tweaks\ACursorGreen
+S|Tweaks\ACursorLime
+S|Tweaks\ACursorOrange
+S|Tweaks\ACursorPink
+S|Tweaks\ACursorPurple
+S|Tweaks\ACursorRed
+S|Tweaks\ACursorTurquoise
+S|Tweaks\ACursorYellow
+S|Tweaks\PirateQuests
+S|Tweaks\SOTENoImperial
+S|Tweaks\SOTEReplacerFei
+S|Tweaks\SOTEReplacerGaal
+S|Tweaks\SOTEReplacerKlissan
+S|Tweaks\SOTEReplacerMaloc
+S|Tweaks\SOTEReplacerPeleng
+S|Tweaks\SOTEReplacerPeople
+S|Evolution\EvoPlanets
+C|моды Файрана|Fairan mods|Evolution\EvoPlanets
+S|FairansVision\FairanBalance
+C|моды Файрана|Fairan mods|FairansVision\FairanBalance
+S|FairansVision\FairanBG
+C|моды Файрана|Fairan mods|FairansVision\FairanBG
+S|FairansVision\FairanCursorG
+C|моды Файрана|Fairan mods|FairansVision\FairanCursorG
+S|FairansVision\FairanEvoPlanets
+C|моды Файрана|Fairan mods|FairansVision\FairanEvoPlanets
+S|FairansVision\FairanExpPlanetsScale
+C|моды Файрана|Fairan mods|FairansVision\FairanExpPlanetsScale
+S|FairansVision\FairanForkGuns
+C|моды Файрана|Fairan mods|FairansVision\FairanForkGuns
+S|FairansVision\FairanGalamapBlue
+C|моды Файрана|Fairan mods|FairansVision\FairanGalamapBlue
+S|FairansVision\FairanGalamapOrange
+C|моды Файрана|Fairan mods|FairansVision\FairanGalamapOrange
+S|FairansVision\FairanGalaxy
+C|моды Файрана|Fairan mods|FairansVision\FairanGalaxy
+S|FairansVision\FairanGPNoIcon
+C|моды Файрана|Fairan mods|FairansVision\FairanGPNoIcon
+S|FairansVision\FairanGunsAcryn
+C|моды Файрана|Fairan mods|FairansVision\FairanGunsAcryn
+S|FairansVision\FairanHulls
+C|моды Файрана|Fairan mods|FairansVision\FairanHulls
+S|FairansVision\FairanIntroBG
+C|моды Файрана|Fairan mods|FairansVision\FairanIntroBG
+S|FairansVision\FairanMedals
+C|моды Файрана|Fairan mods|FairansVision\FairanMedals
+S|FairansVision\FairanMM
+C|моды Файрана|Fairan mods|FairansVision\FairanMM
+S|FairansVision\FairanMusic
+C|моды Файрана|Fairan mods|FairansVision\FairanMusic
+S|FairansVision\FairanNames
+C|моды Файрана|Fairan mods|FairansVision\FairanNames
+S|FairansVision\FairanPBRebalance
+C|моды Файрана|Fairan mods|FairansVision\FairanPBRebalance
+S|FairansVision\FairanPBShablons
+C|моды Файрана|Fairan mods|FairansVision\FairanPBShablons
+S|FairansVision\FairanPBVoice
+C|моды Файрана|Fairan mods|FairansVision\FairanPBVoice
+S|FairansVision\FairanPortraits
+C|моды Файрана|Fairan mods|FairansVision\FairanPortraits
+S|FairansVision\FairanRealEquip
+C|моды Файрана|Fairan mods|FairansVision\FairanRealEquip
+S|FairansVision\FairanSR2DominatorsMenu
+C|моды Файрана|Fairan mods|FairansVision\FairanSR2DominatorsMenu
+S|FairansVision\FairanSR2PQuestStyle
+C|моды Файрана|Fairan mods|FairansVision\FairanSR2PQuestStyle
+S|FairansVision\FairanSR2RebootMenu
+C|моды Файрана|Fairan mods|FairansVision\FairanSR2RebootMenu
+S|FairansVision\FairanVanilaBG
+C|моды Файрана|Fairan mods|FairansVision\FairanVanilaBG
+S|FairansVision\FairanWeapons
+C|моды Файрана|Fairan mods|FairansVision\FairanWeapons
+S|PlanetaryBattles\PBFairanColorOrange
+C|моды Файрана|Fairan mods|PlanetaryBattles\PBFairanColorOrange
+S|PlanetaryBattles\PBFairanGraphics
+C|моды Файрана|Fairan mods|PlanetaryBattles\PBFairanGraphics
+S|FairansVision\FairanCoalitionHeart
+K|Сердце Коалиции|Coalition Heart|FairansVision\FairanCoalitionHeart
+S|Tweaks\BetterGameoverText
+S|Tweaks\MenuTQRobotsMapUnlocker
+S|ZeaDeathWish
+S|Tweaks\LeoDomikShipsUpdate15
+S|Tweaks\LeoDomikShipsUpdate30
+S|Tweaks\German
+S|Tweaks\Spanish
