@@ -1,4 +1,4 @@
-V|2026.12.16.1827|16.12.2026
+V|2026.12.17.0044|17.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
 G|sol|off|Солянка|Solyanka|39 модов|39 mods|не поддерживается автором|not supported by its author|
@@ -9,7 +9,7 @@ G|fairan|off|Моды Файрана|Fairan Mods|30 модов (графика, 
 G|xeno|off|XenoMods|XenoMods|<mods>, последняя версия автора: <ver>|<mods>, the author's latest version: <ver>|||https://github.com/Xenomorphchyma/XenoMods
 G|fhd|off|FHD|FHD|<mods>, автор Prolog_D: графика, карта, торговля и другое|<mods> by Prolog_D: graphics, galaxy map, trade and more|||https://github.com/Whisky20/fhd-mods
 G|other|off|Другие|Others|45 модов (расширенная галактика, курсоры, графика ТИ и другое)|45 mods (extended galaxy, cursors, Shadow of the Empire graphics and more)|||
-X|xeno|Xenomorphchyma/XenoMods|Mods\XenoMods\;XenoNative\;dsound.dll;XenoCore.dll;XenoNative.ini;README.md;LICENSE|.ini
+X|xeno|Xenomorphchyma/XenoMods|Mods\XenoMods\;dsound.dll;XenoCore.dll;XenoNative.ini;README.md;LICENSE|.ini
 X|fhd|Whisky20/fhd-mods|Mods\FHD_MODS\;Mods\OtherMods\FHD_OnlineChat\;FHDNative\symbols.ini;FHDNative\overrides.ini;FHDNative\Plugins\FHDResolverProbe\;FHDNative.ini;version.dll;FHDCore.dll|.ini
 S|Evolution\EvoAmmoBox
 S|Evolution\EvoArmada
