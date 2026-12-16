@@ -1,10 +1,11 @@
-V|2026.12.16.1801|16.12.2026
+V|2026.12.16.1827|16.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
-G|sol|off|Солянка|Solyanka|39 модов|39 mods|авторы её больше не поддерживают|no longer supported by its authors|
-G|kot|off|Котянка|Kotyanka|45 модов|45 mods|авторы её больше не поддерживают|no longer supported by its authors|
+G|sol|off|Солянка|Solyanka|39 модов|39 mods|не поддерживается автором|not supported by its author|
+G|kot|off|Котянка|Kotyanka|45 модов|45 mods|не поддерживается автором|not supported by its author|
 G|zel|off|Зелмоды|Zel mods|5 модов|5 mods|ZelDomiks не работает вместе с Протекторатом|ZelDomiks does not work with the Protectorate|
-G|den|off|Моды Дена|Den mods|31 мод|31 mods|авторы их больше не поддерживают|no longer supported by their authors|
+G|den|off|Моды Дена|Den mods|31 мод|31 mods|не поддерживаются автором|not supported by their author|
+G|fairan|off|Моды Файрана|Fairan Mods|30 модов (графика, музыка, портреты, баланс и другое)|30 mods (graphics, music, portraits, balance and more)|||
 G|xeno|off|XenoMods|XenoMods|<mods>, последняя версия автора: <ver>|<mods>, the author's latest version: <ver>|||https://github.com/Xenomorphchyma/XenoMods
 G|fhd|off|FHD|FHD|<mods>, автор Prolog_D: графика, карта, торговля и другое|<mods> by Prolog_D: graphics, galaxy map, trade and more|||https://github.com/Whisky20/fhd-mods
 G|other|off|Другие|Others|45 модов (расширенная галактика, курсоры, графика ТИ и другое)|45 mods (extended galaxy, cursors, Shadow of the Empire graphics and more)|||
