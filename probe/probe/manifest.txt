@@ -1,6 +1,0 @@
-V|1.0.0|16.12.2026
-B|https://github.com/space-rangers-universe/universe/releases/download/probe/
-P|probe_c2292654d15d96b2.zip|439|dc38e13e0118ba6e7619d6695316a3fd6cf96b6e
-F|ods\Probe\One\DATA\x.dat|3|fe05bcdcdc4928012781a5f1a2a77cbb5398e106|probe_c2292654d15d96b2.zip
-F|ods\Probe\One\ModuleInfo.txt|58|751bb3aabde0e3bd755767198161018bb47115b1|probe_c2292654d15d96b2.zip
-F|Rangers.exe|9|ea5b4bff881c186ebe5fb02b7c182e981837696d|probe_c2292654d15d96b2.zip
