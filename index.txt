@@ -1,4 +1,4 @@
-V|2026.12.17.0917|17.12.2026
+V|2026.12.17.1004|17.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
 G|sol|off|Солянка|Solyanka|39 модов|39 mods|не поддерживается автором|not supported by its author|
@@ -11,7 +11,7 @@ G|fhd|off|FHD|FHD|<mods>, автор Prolog_D: графика, карта, то�
 G|other|off|Другие|Others|45 модов (расширенная галактика, курсоры, графика ТИ и другое)|45 mods (extended galaxy, cursors, Shadow of the Empire graphics and more)|||
 X|xeno|Xenomorphchyma/XenoMods|Mods\XenoMods\;dsound.dll;XenoCore.dll;XenoNative.ini;README.md;LICENSE|.ini
 X|fhd|Whisky20/fhd-mods|Mods\FHD_MODS\;Mods\OtherMods\FHD_OnlineChat\;FHDNative\symbols.ini;FHDNative\overrides.ini;FHDNative\Plugins\FHDResolverProbe\;FHDNative.ini;version.dll;FHDCore.dll|.ini
-Y|xeno|stable|XenoNative\|XenoStable|XenoStable|DirectX 12, достижения с модами|DirectX 12, achievements with mods|работает всегда, бывают лаги|always active, may cause lag
+Y|xeno|stable|XenoNative\|XenoStable|XenoStable|DirectX 12, достижения с модами|DirectX 12, achievements with mods||
 E|0.9.8.0|837632|27fb2bfc20b65d77cf2a1f8d8f6fb089947c64d4|Universe_0.9.8.0.exe
 B|https://github.com/space-rangers-universe/universe/releases/download/launcher/
 S|Evolution\EvoAmmoBox
