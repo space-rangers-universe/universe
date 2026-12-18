@@ -1,4 +1,4 @@
-V|1.0.0|16.12.2026
+V|1.0.1|18.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,6 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
+P|base_3c79625355562c99.zip|1125|d6ad9565bd750a733c854aec30bfee7003e05270
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -304,7 +305,7 @@ F|Mods\Evolution\EvoFemRangers\DATA\Ship\SecretAgentPeople_short.hai|870452|1d7f
 F|Mods\Evolution\EvoFemRangers\ModuleInfo.txt|2042|a9b577ab5ea83a2dd2a74973b1d5d556ca2e811d|base_6bafd1b16a5604f2.zip
 F|Mods\Evolution\EvoFreeInflation\CFG\CacheData.dat|114|9e7e5b76843f16a027e1c9f6c271d59dfd4c9895|base_6bafd1b16a5604f2.zip
 F|Mods\Evolution\EvoFreeInflation\CFG\Eng\Lang.dat|153|5918ef73eeff5525e2245fd34477ba091b417de7|base_6bafd1b16a5604f2.zip
-F|Mods\Evolution\EvoFreeInflation\CFG\Main.dat|304|9b3be4aa5d3ffd21344751881181d127b264ba52|base_6bafd1b16a5604f2.zip
+F|Mods\Evolution\EvoFreeInflation\CFG\Main.dat|385|0860d79721c4d75383b2563391234c563731e1ad|base_3c79625355562c99.zip
 F|Mods\Evolution\EvoFreeInflation\CFG\Rus\Lang.dat|153|5918ef73eeff5525e2245fd34477ba091b417de7|base_6bafd1b16a5604f2.zip
 F|Mods\Evolution\EvoFreeInflation\DATA\Script\Mod_EvoFreeInflation.scr|3644|0a9bbdef7bb2d23157309c28e444b2a4cf15adbb|base_6bafd1b16a5604f2.zip
 F|Mods\Evolution\EvoFreeInflation\ModuleInfo.txt|4750|dc83fd38d355e429432157c298e9782f980e7fd6|base_6bafd1b16a5604f2.zip
@@ -454,7 +455,7 @@ F|Mods\Evolution\EvoNewBeginnings\DATA\Script\MS_SB1.scr|3725|2d2bfa1008aa09147c
 F|Mods\Evolution\EvoNewBeginnings\ModuleInfo.txt|2110|2268f9136e66bb002761ab9587770301743761df|base_e07fb77146921d20.zip
 F|Mods\Evolution\EvoNoInflation\CFG\CacheData.dat|110|95857aa2179254d5a55f7243de23a0f60c372727|base_e07fb77146921d20.zip
 F|Mods\Evolution\EvoNoInflation\CFG\Eng\Lang.dat|395|e8d4c5adecba53dfcd475214958e202df77a4651|base_e07fb77146921d20.zip
-F|Mods\Evolution\EvoNoInflation\CFG\Main.dat|306|061052678abfec77ae4f500ce935ed61f3b0c268|base_e07fb77146921d20.zip
+F|Mods\Evolution\EvoNoInflation\CFG\Main.dat|384|881826d75e52bd1781373104d1b454f843d61f9e|base_3c79625355562c99.zip
 F|Mods\Evolution\EvoNoInflation\CFG\Rus\Lang.dat|381|9f234704133ef23ba82eacf20a8aaf09f767d8e3|base_e07fb77146921d20.zip
 F|Mods\Evolution\EvoNoInflation\DATA\Script\Mod_EvoNoInflation.scr|849|7fcc6bcdde0ce1d621873191b2cd4d0e93b91968|base_e07fb77146921d20.zip
 F|Mods\Evolution\EvoNoInflation\ModuleInfo.txt|5256|965bb084c0e0b3ebb6317903f8c597cef2147fc9|base_e07fb77146921d20.zip
