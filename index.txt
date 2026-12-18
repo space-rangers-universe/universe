@@ -1,4 +1,4 @@
-V|2026.12.18.1118|18.12.2026
+V|2026.12.18.1529|18.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
 G|sol|off|Солянка|Solyanka|39 модов|39 mods|не поддерживается автором|not supported by its author|
@@ -12,7 +12,7 @@ G|other|off|Другие|Others|45 модов (расширенная галак
 X|xeno|Xenomorphchyma/XenoMods|Mods\XenoMods\;dsound.dll;XenoCore.dll;XenoNative.ini;README.md;LICENSE|.ini
 X|fhd|Whisky20/fhd-mods|Mods\FHD_MODS\;Mods\OtherMods\FHD_OnlineChat\;FHDNative\symbols.ini;FHDNative\overrides.ini;FHDNative\Plugins\FHDResolverProbe\;FHDNative.ini;version.dll;FHDCore.dll|.ini
 Y|xeno|stable|XenoNative\|XenoStable|XenoStable|DirectX 12, достижения с модами|DirectX 12, achievements with mods||
-E|0.9.9.1|843264|3026d9c2d46f8fe1664e4704bcff700b636bcd13|Universe_0.9.9.1.exe
+E|0.9.9.2|845824|03d5e3a7161670576811aa4c72b5fb79d8874f78|Universe_0.9.9.2.exe
 B|https://github.com/space-rangers-universe/universe/releases/download/launcher/
 S|Evolution\EvoAmmoBox
 S|Evolution\EvoArmada
