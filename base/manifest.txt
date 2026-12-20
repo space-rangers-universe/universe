@@ -1,4 +1,4 @@
-V|1.0.3|19.12.2026
+V|1.0.4|20.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_9bd45114828c76c2.zip|4078|9dc792d28268fff1310bfae406a32d0c692ac195
+P|base_2f13f9ebb219b1eb.zip|23192|ac11e4f1e139d90aeab3df2359b61e85cfccbd80
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -188,6 +188,7 @@ P|base_07f42b87076ab71c.zip|13472386|f2e7e46090a399cbc0804fe0857f99485589ffa1
 P|base_98837c012227a853.zip|48227235|7b54edecce39369e9270ff6fa91413a712e0ed1b
 P|base_871a7213dca65140.zip|44889513|1f4d8a6a7134f144fb6321302c8b936e36d26be8
 P|base_2bf6e831d9a46118.zip|43479824|1ad5355ecf495813a9e01a9f958531bdcf0a46a6
+P|base_9bd45114828c76c2.zip|4078|9dc792d28268fff1310bfae406a32d0c692ac195
 P|base_cdfa2a92a1957e99.zip|45873426|b6e080fb762a671b2e73b41e25df9bbc1d824778
 P|base_9cb1c262061f20ee.zip|49074105|1024ca1000ad3b19ac2eeb25beef68c6d95644fc
 P|base_c54aa7aec65d103b.zip|48325210|4091cf2ce7d873018680e951462f33374faa71ad
@@ -1581,8 +1582,8 @@ F|Mods\Expansion\ExpTC\DATA\Ship\ExperimentalHull.hai|1758260|196d363d62c28f54e2
 F|Mods\Expansion\ExpTC\DATA\Ship\Lifeboat.hai|1706036|1b2dbac78fc7fce4ed169c725a93c93606f46f1f|base_40201b368710f209.zip
 F|Mods\Expansion\ExpTC\ModuleInfo.txt|2806|7e5c8546c0e73ce4e3aafb33b0cb21891fc5b474|base_40201b368710f209.zip
 F|Mods\Expansion\ExpTraitors\CFG\CacheData.dat|481|9988f64ecb022a32750b41bef23ab3f13fa5a71d|base_40201b368710f209.zip
-F|Mods\Expansion\ExpTraitors\CFG\Main.dat|2451|31c503151396125760f0c091935aefcd69f81f90|base_40201b368710f209.zip
-F|Mods\Expansion\ExpTraitors\CFG\Rus\Lang.dat|20348|5333dfbb476e414e1ee1946f976d003358c1c8dc|base_40201b368710f209.zip
+F|Mods\Expansion\ExpTraitors\CFG\Main.dat|2486|bf23378c7e82f8ff738201f95468968326d8ce6b|base_2f13f9ebb219b1eb.zip
+F|Mods\Expansion\ExpTraitors\CFG\Rus\Lang.dat|20353|4f3b4c55443fb4db3d27c772f6b94d641900995e|base_2f13f9ebb219b1eb.zip
 F|Mods\Expansion\ExpTraitors\DATA\Buttons\TurnH.gi|10224|c8ffd81943eb9c1ee7e7fcbf20a2612961a211ce|base_40201b368710f209.zip
 F|Mods\Expansion\ExpTraitors\DATA\Items\Hull\TraitorHull_anim.gai|615905|a35fed225b8c73488a88a915cbbffba0092d1d0f|base_40201b368710f209.zip
 F|Mods\Expansion\ExpTraitors\DATA\Items\Hull\TraitorHull_item.gi|2036|ade8165e63229c32bdea0f7fe7ff90e65bd6d852|base_40201b368710f209.zip
