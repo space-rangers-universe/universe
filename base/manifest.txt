@@ -1,4 +1,4 @@
-V|1.0.6|24.12.2026
+V|1.0.7|24.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_3b3de0083e87e7f5.zip|22704|99717c5a4fa54154e4105d5f3869050429a00c8e
+P|base_a8664968af4b1cfa.zip|32604|05da7fc83fa86848c9be2a7a4c72b41520b66153
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -140,6 +140,7 @@ P|base_19648f6ada24ada6.zip|25655723|9e265b984dd2e48e754f44cf74d37f998d655081
 P|base_66c50a259e8ae0f1.zip|26122342|130450f245c7df0375fd8ed52eea159ba23f1f66
 P|base_ed81f744da4be50a.zip|13967594|3c76445be56cd605bbd302b78737a7547dc4cba3
 P|base_11736068e1cdc8c7.zip|8775197|23c6b5bc776f52653bb4cf820c0961f4c8215929
+P|base_3b3de0083e87e7f5.zip|22704|99717c5a4fa54154e4105d5f3869050429a00c8e
 P|base_9a9476497f181610.zip|8465593|66e0f6f4fe3ce25cba268911c8c051dbee8cd351
 P|base_242ec2b72d74feb7.zip|6067347|854983d62f04db2d7079926727e5cefc777fa306
 P|base_40201b368710f209.zip|24810832|7745b331489f319ecc31696c2a5f639d6935a199
@@ -2076,7 +2077,7 @@ F|Mods\OtherMods\SR1Faces\DATA\Captain\People_35.gai|1279266|f8ca0d4ea4a1aee4f9b
 F|Mods\OtherMods\SR1Faces\DATA\Captain\People_35.gi|19440|d354786fcd8f29ead270b79fe43d94797e3eece2|base_3ee43ab831349248.zip
 F|Mods\OtherMods\SR1Faces\DATA\Captain\People_36.gai|995594|040541dd86b461915ba79fbd0d391e84e727b305|base_3ee43ab831349248.zip
 F|Mods\OtherMods\SR1Faces\DATA\Captain\People_36.gi|19440|5b32731522c59edca16ab5874bfe9aae90558763|base_3ee43ab831349248.zip
-F|Mods\OtherMods\SR1Faces\DATA\Script\PC_fem_rangers.scr|448958|c760e56f9e2cce966e4f8ddcf548b236b79ad724|base_3ee43ab831349248.zip
+F|Mods\OtherMods\SR1Faces\DATA\Script\PC_fem_rangers.scr|448958|bd5af476d1d72b855e699c0c2426b294c705ffc7|base_a8664968af4b1cfa.zip
 F|Mods\OtherMods\SR1Faces\ModuleInfo.txt|914|557bc68f453cd394d8537b307fc3574d105bb07a|base_3ee43ab831349248.zip
 F|Mods\OtherMods\SR1Gaals&Pirates\CFG\CacheData.dat|113|4ea0f108b2612687219458f91915aa23365c9310|base_3ee43ab831349248.zip
 F|Mods\OtherMods\SR1Gaals&Pirates\CFG\Main.dat|100|a4c13e64e27e29a39f91e09d2ec2909ba477fe98|base_3ee43ab831349248.zip
