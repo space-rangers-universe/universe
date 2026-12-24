@@ -1,4 +1,4 @@
-V|1.0.5|24.12.2026
+V|1.0.6|24.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_7c6443b52db0127f.zip|22074|5725601db82e03c6bec4607d6eeb40ea7e17740f
+P|base_3b3de0083e87e7f5.zip|22704|99717c5a4fa54154e4105d5f3869050429a00c8e
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -145,6 +145,7 @@ P|base_242ec2b72d74feb7.zip|6067347|854983d62f04db2d7079926727e5cefc777fa306
 P|base_40201b368710f209.zip|24810832|7745b331489f319ecc31696c2a5f639d6935a199
 P|base_2f13f9ebb219b1eb.zip|23192|ac11e4f1e139d90aeab3df2359b61e85cfccbd80
 P|base_affba74f1f5adfbf.zip|11274607|da09af00355f03c3e8baeaf829d7588287d5a687
+P|base_7c6443b52db0127f.zip|22074|5725601db82e03c6bec4607d6eeb40ea7e17740f
 P|base_c890c818c2a3ce2b.zip|23727343|9a8af330030bcbef748f9d2e9d7fc0b6230a2434
 P|base_3ee43ab831349248.zip|11417960|c5f9d02b695e9d20f03f4106481d7b99fe4b68d2
 P|base_3b6ae67e2194580e.zip|24771094|9aabcf01491355a3cfb9301f9e05aa9abd603c8b
@@ -1403,7 +1404,7 @@ F|Mods\Expansion\ExpRepair\DATA\Script\Mod_ExpRepair.scr|345252|f8dae5101115b8c4
 F|Mods\Expansion\ExpRepair\ModuleInfo.txt|3300|253509f4e4b5e4e263098c47c947cb56a8abf5cd|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\CFG\CacheData.dat|504|7c10e85eb96b97c682e42ec694e67d5b9e669bbd|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\CFG\Eng\Lang.dat|10586|74f85ee4bc03f629bec19ce3203784d197c056a8|base_11736068e1cdc8c7.zip
-F|Mods\Expansion\ExpScienceRanks\CFG\Main.dat|2096|2a12377b5cc76bf85efad1476a16490671c30f6c|base_11736068e1cdc8c7.zip
+F|Mods\Expansion\ExpScienceRanks\CFG\Main.dat|2212|741807597c30cda9a0ca768cefc3873b3aa0a26e|base_3b3de0083e87e7f5.zip
 F|Mods\Expansion\ExpScienceRanks\CFG\Rus\Lang.dat|10826|2026a8f6f0d86528248cf9fda65218ff9a3e5a1e|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\FormShip2\BH_img.gi|2262|69780ec2405e80bb4fd92fbe079e0342e62c7fbc|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\FormShip2\RP_SR.gi|4167|87b3e74e30ad18364c006aaa0928144b91614891|base_11736068e1cdc8c7.zip
@@ -1429,7 +1430,7 @@ F|Mods\Expansion\ExpScienceRanks\DATA\PanelSpace2\MG_A.gi|1555|b8684be7807e45291
 F|Mods\Expansion\ExpScienceRanks\DATA\PanelSpace2\MG_D.gi|1056|955022b1b4d0429bfd1983d95e3162c19bc3b77e|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\PanelSpace2\MG_H.gi|1272|983a2e79f738d3f9cbd6f8cc8bcca6b220f3757e|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\PanelSpace2\MG_N.gi|1272|adf9d4cb6fea2dd54d629527eff668d0f540797f|base_11736068e1cdc8c7.zip
-F|Mods\Expansion\ExpScienceRanks\DATA\Script\Mod_ExpScienceRanks.scr|186832|fcf2723c431fd6531ed8f10dad42d081d82ea49b|base_11736068e1cdc8c7.zip
+F|Mods\Expansion\ExpScienceRanks\DATA\Script\Mod_ExpScienceRanks.scr|189666|f18b6b15b0cc12d89f74af5999a463d4eb8158d9|base_3b3de0083e87e7f5.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\ShipP\2MA.gi|29551|8da974501642de4f9a16ad2607db950d30992b29|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\ShipP\2MD.gi|29611|fc502f7bb820940ae26c85257fc0d57a60ac5862|base_11736068e1cdc8c7.zip
 F|Mods\Expansion\ExpScienceRanks\DATA\ShipP\2MG.gi|29142|bdce3669f4a7dcc877faff2022c133d5db0ea1c6|base_11736068e1cdc8c7.zip
