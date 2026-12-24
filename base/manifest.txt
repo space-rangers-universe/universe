@@ -1,4 +1,4 @@
-V|1.0.7|24.12.2026
+V|1.0.8|24.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_a8664968af4b1cfa.zip|32604|05da7fc83fa86848c9be2a7a4c72b41520b66153
+P|base_a859fe2394c03468.zip|1561456|e0460a9887b8159d42a8a1025942035f601e0b76
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -149,6 +149,7 @@ P|base_affba74f1f5adfbf.zip|11274607|da09af00355f03c3e8baeaf829d7588287d5a687
 P|base_7c6443b52db0127f.zip|22074|5725601db82e03c6bec4607d6eeb40ea7e17740f
 P|base_c890c818c2a3ce2b.zip|23727343|9a8af330030bcbef748f9d2e9d7fc0b6230a2434
 P|base_3ee43ab831349248.zip|11417960|c5f9d02b695e9d20f03f4106481d7b99fe4b68d2
+P|base_a8664968af4b1cfa.zip|32604|05da7fc83fa86848c9be2a7a4c72b41520b66153
 P|base_3b6ae67e2194580e.zip|24771094|9aabcf01491355a3cfb9301f9e05aa9abd603c8b
 P|base_c18120d20e7387bf.zip|36816418|eaab0032a301e90ebd8b08e3060ed44586c0e8db
 P|base_edd1d35b1e49fd8e.zip|33163329|adcd0064629a9eb60ab029d467f3bcfd421ed373
@@ -6082,7 +6083,7 @@ F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\CityBG\2Gaal.gi|4147296|af65e0eb1175278428
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\CityBG\2Maloc.gi|4147296|145a209f5a1958dd51449167ea93988b0b3bdbb8|base_e6f929cee781e303.zip
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\CityBG\2Peleng.gi|4147296|97a5717a26b312e54f1286d98b6aa81277558e3d|base_e6f929cee781e303.zip
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\CityBG\2People.gi|4147296|d5801e48ead911bdcbee822bd83389a343badb38|base_e6f929cee781e303.zip
-F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\GovBG\2FeiBG.gi|4147296|11dcaed658a2297ba18f71bc65250d15875510e2|base_e6f929cee781e303.zip
+F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\GovBG\2FeiBG.gi|4147296|7fd39d1efc726f5ea538196c16743b55bc1758e6|base_a859fe2394c03468.zip
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\GovBG\2GaalBG.gi|4147296|0cf93b3274f6e54f905982c9e456039cfd082176|base_e6f929cee781e303.zip
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\GovBG\2MalocBG.gi|4147296|42529658c570b2e66dc3c152c91fd5b389100227|base_e6f929cee781e303.zip
 F|Mods\Tweaks\KlaxonsCoalitionBG\DATA\GovBG\2PelengBG.gi|4147296|528f1c8484b88366727a4182be13389bda77ca25|base_e6f929cee781e303.zip
