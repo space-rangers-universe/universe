@@ -1,4 +1,4 @@
-V|1.0.4|20.12.2026
+V|1.0.5|24.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_2f13f9ebb219b1eb.zip|23192|ac11e4f1e139d90aeab3df2359b61e85cfccbd80
+P|base_7c6443b52db0127f.zip|22074|5725601db82e03c6bec4607d6eeb40ea7e17740f
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -143,6 +143,7 @@ P|base_11736068e1cdc8c7.zip|8775197|23c6b5bc776f52653bb4cf820c0961f4c8215929
 P|base_9a9476497f181610.zip|8465593|66e0f6f4fe3ce25cba268911c8c051dbee8cd351
 P|base_242ec2b72d74feb7.zip|6067347|854983d62f04db2d7079926727e5cefc777fa306
 P|base_40201b368710f209.zip|24810832|7745b331489f319ecc31696c2a5f639d6935a199
+P|base_2f13f9ebb219b1eb.zip|23192|ac11e4f1e139d90aeab3df2359b61e85cfccbd80
 P|base_affba74f1f5adfbf.zip|11274607|da09af00355f03c3e8baeaf829d7588287d5a687
 P|base_c890c818c2a3ce2b.zip|23727343|9a8af330030bcbef748f9d2e9d7fc0b6230a2434
 P|base_3ee43ab831349248.zip|11417960|c5f9d02b695e9d20f03f4106481d7b99fe4b68d2
@@ -1607,7 +1608,7 @@ F|Mods\Expansion\ExpTraitors\DATA\Sounds\ParrotPhrase5.wav|154262|3ab9eb5655e438
 F|Mods\Expansion\ExpTraitors\DATA\Sounds\ParrotPhrase6.wav|184050|9e0724dec55e18ac55a1c20df7378b463d8d2281|base_affba74f1f5adfbf.zip
 F|Mods\Expansion\ExpTraitors\ModuleInfo.txt|5910|abc5e034fce083eada4d4f9671e71bd860318e93|base_affba74f1f5adfbf.zip
 F|Mods\OtherMods\Assistant\CFG\CacheData.dat|857|3e0346863e0b22af8a8cb33a429b6dcd49c23aa3|base_affba74f1f5adfbf.zip
-F|Mods\OtherMods\Assistant\CFG\Main.dat|21301|ad56cf22d37109b72f9c2cd9ec0dc11a83a2b8a8|base_affba74f1f5adfbf.zip
+F|Mods\OtherMods\Assistant\CFG\Main.dat|21892|cb827aaa1142ab7ff70b4bce5821072561f2cd70|base_7c6443b52db0127f.zip
 F|Mods\OtherMods\Assistant\DATA\FormAst\AstAddition.gi|11965|b3cca70d71b5ab7f171bc200412f297f85c93b41|base_affba74f1f5adfbf.zip
 F|Mods\OtherMods\Assistant\DATA\FormAst\AstAddMM_A.gi|2964|480ebd6815d4d2d1c9a46f722a0aa339263caa12|base_affba74f1f5adfbf.zip
 F|Mods\OtherMods\Assistant\DATA\FormAst\AstAddMM_D.gi|2964|0f4a92ba83e845c6487a98a3772085e9deccc879|base_affba74f1f5adfbf.zip
