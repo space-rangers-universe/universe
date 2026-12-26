@@ -1,4 +1,4 @@
-V|1.0.8|24.12.2026
+V|1.0.9|26.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_a859fe2394c03468.zip|1561456|e0460a9887b8159d42a8a1025942035f601e0b76
+P|base_8b1f782989960533.zip|18678|22ad739898458887eb938d0db720bd80d56b1769
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -182,6 +182,7 @@ P|base_1f9784fd20df7abd.zip|43683521|fd93e3065f4a19c23d2591184714e81fdc54c3b8
 P|base_cf078c746e0b81cc.zip|45151274|ac0134c5faa02ba0a329622c4fa800617d76c868
 P|base_2f3b6411d8af4d1f.zip|24136923|6a1bbbbda9267caef5f27976afee081f99a6ab4c
 P|base_e6f929cee781e303.zip|25732653|db3076d97d4b8773c6f26c622fcd2b1e270a6e15
+P|base_a859fe2394c03468.zip|1561456|e0460a9887b8159d42a8a1025942035f601e0b76
 P|base_8a7d4e3e70849686.zip|13119548|ea373b4b3269bf811403fc193216622aea4d7cc6
 P|base_da9821d4df7ad1fe.zip|40282333|f1a91efb295deb016637a9fba2ebc723edc2a2bf
 P|base_eb3346a4dd13557c.zip|17866927|7ff63069b09aeb0a413e65545f05fd7ae67fd793
@@ -946,9 +947,9 @@ F|Mods\Expansion\ExpCB\DATA\Items\SecretPackage.gi|1930|391bf2ddc17cfd7ddc463e02
 F|Mods\Expansion\ExpCB\DATA\Script\Mod_ExpCB.scr|154496|0460431c2d2426345b2f4b7b5d4b537d789e94db|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpCB\ModuleInfo.txt|1678|8c3370098a172af78947560a7ef09120921f4599|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpExplorers\CFG\CacheData.dat|109|fa8046a6671d4803694aede31cd41291d6029833|base_6d17d3397c303642.zip
-F|Mods\Expansion\ExpExplorers\CFG\Eng\Lang.dat|8934|de08dfc0fad9306012c24b0e1e34ab8f73b27e8d|base_6d17d3397c303642.zip
+F|Mods\Expansion\ExpExplorers\CFG\Eng\Lang.dat|8984|bf7e5c524a592b1f2d23574e4068c930b67574dc|base_8b1f782989960533.zip
 F|Mods\Expansion\ExpExplorers\CFG\Main.dat|90|bce5aee5e600fe7de2f88bcf9efad56dfae6db87|base_6d17d3397c303642.zip
-F|Mods\Expansion\ExpExplorers\CFG\Rus\Lang.dat|9283|fe5cdf099a43cfdf4eed9323ce77667487713f5f|base_6d17d3397c303642.zip
+F|Mods\Expansion\ExpExplorers\CFG\Rus\Lang.dat|9334|4c390ded3ab873d555f8d15e43bf4c03988fea34|base_8b1f782989960533.zip
 F|Mods\Expansion\ExpExplorers\DATA\Script\Mod_ExpExplorers.scr|120069|5e959b64ce756288d2f1c702c32051f5fee21b19|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpExplorers\ModuleInfo.txt|4738|15590dd3a26b7bc8967c349ce41a585be7a0b359|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpGuns\CFG\CacheData.dat|454|d4deba18daa36777fb8fc8acbf1635bde9a27265|base_6d17d3397c303642.zip
