@@ -1,4 +1,4 @@
-V|2026.12.20.0110|20.12.2026
+V|2026.12.28.1547|28.12.2026
 G|base|base|Universe|Universe|168 модов, основа сборки|168 mods, the base of the build|||
 G|mercs|on|Universe Mercs|Universe Mercs|Наёмники, штабы организаций, Расцвет Протектората|Mercenaries, organization HQs, Rise of the Protectorate|||https://raw.githubusercontent.com/Whisky20/universe-mercs/main
 G|sol|off|Солянка|Solyanka|39 модов|39 mods|не поддерживается автором|not supported by its author|
@@ -13,8 +13,9 @@ X|xeno|Xenomorphchyma/XenoMods|Mods\XenoMods\;dsound.dll;XenoCore.dll;XenoNative
 X|fhd|Whisky20/fhd-mods|Mods\FHD_MODS\;Mods\OtherMods\FHD_OnlineChat\;FHDNative\symbols.ini;FHDNative\overrides.ini;FHDNative\Plugins\FHDResolverProbe\;FHDNative.ini;version.dll;FHDCore.dll|.ini
 Y|xeno|stable|XenoNative\|XenoStable|XenoStable|DirectX 12, достижения с модами|DirectX 12, achievements with mods||
 Y|fhd|anim|Mods\FHD_MODS\FHD_Animation\|FHD_Animation|FHD_Animation|переделанные анимации правительств, 2 ГБ|reworked government animations, 2 GB|||keep
-E|0.9.9.5|860672|19e2c1607f6c816bb02d6bab19a06249a79ff0e7|Universe_0.9.9.5.exe
+E|0.9.9.6|886272|1138f0c60fbb3c6c334fddc78aafb432cfb91800|Universe_0.9.9.6.exe
 B|https://github.com/space-rangers-universe/universe/releases/download/launcher/
+Q|winter-2026|2026-12-31|https://script.google.com/macros/s/AKfycbwx-4ta8eR9JOht61NKk9wxbCdGVhx-2kYnW-JLpUo8oX0IVyEcDcoaXvG8ICToEJeemg/exec
 S|Evolution\EvoAmmoBox
 S|Evolution\EvoArmada
 S|Evolution\EvoArtDominator
