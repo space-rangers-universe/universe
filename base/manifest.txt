@@ -1,4 +1,4 @@
-V|1.0.9|26.12.2026
+V|1.0.10|31.12.2026
 D|Expansion\ExpAcryn
 D|Expansion\ExpArts
 D|Expansion\ExpArtsPlus
@@ -120,7 +120,7 @@ D|PlanetaryBattles\PBNewSky
 D|PlanetaryBattles\PBRobotsAutoBoom
 D|Evolution\EvoFemRangers
 B|https://github.com/space-rangers-universe/universe/releases/download/base/
-P|base_8b1f782989960533.zip|18678|22ad739898458887eb938d0db720bd80d56b1769
+P|base_11a1c02e2b8dd575.zip|27412|ec0beb91e483bb828662ef381c43501516296b9d
 P|base_7f238615e481e380.zip|8137848|dc9477feca6833c38fec3b9bf3f4cbc75447c0cb
 P|base_8f7d83e2594fd0ee.zip|8086705|c3e5767a86e359fe305b661259c7e85f2ba02ee9
 P|base_a0e4ca3680da8ab8.zip|9218225|47c5090d511b3d384a99687b280199661ab1c5c8
@@ -136,6 +136,7 @@ P|base_e8b9eae39676b3c1.zip|17248782|8e17279e3309bbb55cf74ff74d2cb8e87bba6b85
 P|base_a7c625dd0a5931ac.zip|27166191|e8dcf5e12c7391adf38ac1eb8be8c77849abd02b
 P|base_e8e0fb11a7aca7c5.zip|17239688|8b9e03c07dab80fb3bd3aefe83b92601d3fb99cf
 P|base_6d17d3397c303642.zip|21240761|03c6982b91665ea84cbf700365e4946401259fc6
+P|base_8b1f782989960533.zip|18678|22ad739898458887eb938d0db720bd80d56b1769
 P|base_19648f6ada24ada6.zip|25655723|9e265b984dd2e48e754f44cf74d37f998d655081
 P|base_66c50a259e8ae0f1.zip|26122342|130450f245c7df0375fd8ed52eea159ba23f1f66
 P|base_ed81f744da4be50a.zip|13967594|3c76445be56cd605bbd302b78737a7547dc4cba3
@@ -805,7 +806,7 @@ F|Mods\Expansion\ExpBlackMarket\DATA\Ruins\BMbg.gi|4147296|09570b55868400d1e4215
 F|Mods\Expansion\ExpBlackMarket\DATA\Ruins\BM_i.gi|47100|2df4051be772a57112cdb12984ce4ae25ffd7426|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpBlackMarket\DATA\Ruins\MapBM.gi|566|fb80e21892a2cad9c5af12f58c9c7280c711438a|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpBlackMarket\DATA\Script\Mod_ExpBlackMarket_1.scr|48074|102bb418dd036287638201f254686c033b0e56b2|base_6d17d3397c303642.zip
-F|Mods\Expansion\ExpBlackMarket\DATA\Script\Mod_ExpBlackMarket_2.scr|264799|473097a2904be534330aff4b9263bbefee40fa84|base_6d17d3397c303642.zip
+F|Mods\Expansion\ExpBlackMarket\DATA\Script\Mod_ExpBlackMarket_2.scr|265165|854f94b661e4370951361e41f0e7bef0d6d2307a|base_11a1c02e2b8dd575.zip
 F|Mods\Expansion\ExpBlackMarket\DATA\ShipP\SmugglerPeleng.gi|23155|46cad7bbe7efafc1cd1666a3d8d8d12ea9b49066|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpBlackMarket\DATA\Ship\SmugglerPeleng.hai|1096756|3f82c0b5bccfa12d03fdd4f159c17dcd40573cb9|base_6d17d3397c303642.zip
 F|Mods\Expansion\ExpBlackMarket\DATA\Ship\SmugglerPelengs.hai|365620|11b226be2e3124c46821f5c20c1083b86bfc0222|base_6d17d3397c303642.zip
